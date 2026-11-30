@@ -80,6 +80,17 @@ export default function DecemberSpecialPage() {
         </Container>
       </section>
 
+      <section className="border-b border-stone-300 py-12 sm:py-16">
+        <Container className="max-w-3xl">
+          <h2 className="font-display text-2xl leading-tight text-charcoal sm:text-3xl">{c.coversHeading}</h2>
+          <ul className="mt-5 list-disc space-y-3 pl-5 text-lg leading-relaxed text-stone-700 marker:text-pine-600">
+            {c.covers.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
       <FinalCTA />
     </>
   );
