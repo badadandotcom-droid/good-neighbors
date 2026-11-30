@@ -22,7 +22,7 @@ const PAGES = [
   "/service-areas/durham-region", "/wildlife/raccoon-feces-removal", "/wildlife/skunks", "/wildlife/dead-animal-removal", "/wildlife/balcony-pigeons",
   "/service-areas/york-region", "/service-areas/markham", "/service-areas/vaughan", "/service-areas/richmond-hill",
   "/service-areas/newmarket", "/service-areas/aurora", "/service-areas/stouffville",
-  "/wildlife/raccoon-under-deck", "/wildlife/attic-cleanup", "/wildlife/dead-bird-removal", "/november-special",
+  "/wildlife/raccoon-under-deck", "/wildlife/attic-cleanup", "/wildlife/dead-bird-removal", "/november-special", "/december-special",
 ];
 
 for (const extra of process.argv.slice(3)) {
