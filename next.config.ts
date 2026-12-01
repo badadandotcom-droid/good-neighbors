@@ -17,6 +17,15 @@ const nextConfig: NextConfig = {
         destination: "https://g.page/r/CUl3yt5_mvGVEAI/review",
         statusCode: 302,
       },
+      {
+        // The November special page ($699 + HST, Nov 1 to Dec 1 2026) is down
+        // (owner's yes, Oct 28 2026; taken down Dec 1 2026 in GNW Website 39).
+        // Old ad clicks and saved links land on the attic page. Temporary
+        // (302) so nothing caches it.
+        source: "/november-special",
+        destination: "/wildlife/something-in-the-attic",
+        statusCode: 302,
+      },
     ];
   },
 };

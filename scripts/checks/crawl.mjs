@@ -68,14 +68,14 @@ function normalize(html) {
 }
 
 // Pages crawled on top of the sitemap: live pages kept out of the sitemap on
-// purpose (noindex offers reached from an ad only). The November special page
-// (owner, Oct 28 2026) is the one page allowed a price: exactly $699, nothing
-// else ("Normally $850" stays off it: owner, Oct 28, 1:11 PM); every other
-// page keeps the no-dollar-figure rule. The December special page (owner,
-// Nov 30 2026) is the same kind of page: exactly $999.
-const EXTRA_PATHS = ["/november-special", "/december-special"];
+// purpose (noindex offers reached from an ad only). The December special page
+// (owner, Nov 30 2026) is the one page allowed a price: exactly $999, nothing
+// else (no regular price on it); every other page keeps the
+// no-dollar-figure rule. (The November special page, $699, came down Dec 1
+// 2026; /november-special now redirects to the attic page.)
+const EXTRA_PATHS = ["/december-special"];
 // /block-and-lock (owner, Nov 23-24 2026) is the one page that may say "block and lock".
-const ALLOWED_FIGURES = { "/november-special": [/\$699\b/g], "/december-special": [/\$999\b/g], "/block-and-lock": [/block and lock/gi] };
+const ALLOWED_FIGURES = { "/december-special": [/\$999\b/g], "/block-and-lock": [/block and lock/gi] };
 
 const sitemap = await (await fetch(`${base}/sitemap.xml`)).text();
 const urls = [...new Set([...[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname), ...EXTRA_PATHS])];
