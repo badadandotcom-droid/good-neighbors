@@ -162,11 +162,13 @@ export const ALWAYS_ON_CALL = {
  */
 export const GOOGLE_RATING: { enabled: boolean; rating: string; href: string } = {
   enabled: true,
+  // 5.0 from Dec 6 2026 (read on a Google search, 9:48 AM, by Canadian
+  // Profiles and Socials 7: 5.0 with 20 reviews; owner, Dec 6: "Fix the page").
   // 4.9 from Nov 12 2026 (read on the Business Profile, 8:30 AM, by Google
   // Profile and Reviews 16/17: 10 reviews, 9 five-star and 1 four-star). Was
   // 5.0 until then. The count is no longer shown (8 on Nov 9, 6 on Nov 3, 4 on
   // Oct 27), so a new review needs a change here only when the rating moves.
-  rating: "4.9",
+  rating: "5.0",
   // Opens the Google listing so people can READ the reviews (owner,
   // Nov 8 2026: tapping the stars went to the write-a-review box). The /review
   // short link (next.config.ts) stays as it is for post-job texts and invoices.
