@@ -343,19 +343,18 @@ export const WILDLIFE: WildlifeEntry[] = [
     seoTitle: "Dead Animal Removal Toronto: On Your Property, Same Day",
     heading: "Dead Animal Removal on Your Property in Toronto",
     metaDescription:
-      "Dead raccoon or squirrel in the attic, a wall, a vent or under the deck? We find it, remove it and clean the spot. Your property, not the road. Toronto & GTA.",
-    summary: "A dead animal found, removed and the spot cleaned: attic, wall, chimney, vent, under a deck or in the yard.",
+      "Dead raccoon, squirrel or skunk in your yard, window well, garage or under a deck? We pick it up and clean the spot. Your property, not the road. Toronto & GTA.",
+    summary: "A dead animal on your property picked up and the spot disinfected: yard, window well, garage or under a deck.",
     intro:
-      "A dead animal in the house makes itself known by smell long before anyone sees it. We find where it died, remove it and clean and disinfect the spot.",
+      "You don't have to touch it. We bag the animal, take it away and disinfect the spot where it was lying.",
     commonSigns: [
       "A smell that gets stronger as the day warms up",
       "Flies gathering at one window or in one room",
       "Scratching or scurrying that stopped a few days ago",
-      "A pet that keeps sniffing at one spot on a wall",
     ],
-    commonAreas: ["Attics", "Inside walls", "Chimneys", "Vents and ducts", "Under decks and sheds"],
+    commonAreas: ["Yards", "Under decks", "Window wells", "Garages"],
     approach:
-      "We track the smell, the flies and where the animal was last heard to the spot where it died, remove it, and clean and disinfect the area.",
+      "We bag the animal, remove it from your property and disinfect the spot where it was lying.",
     iconId: "inspection",
     unlisted: true,
     serviceType: "Dead animal removal",

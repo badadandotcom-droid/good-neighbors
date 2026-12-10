@@ -444,14 +444,21 @@ export const SITUATIONS: SituationContent[] = [
     // docs/reviews/2026-10-22-dead-animal-review.md): the City of Toronto's
     // dead-animal page (what the City collects and where), Toronto's bat page
     // (a dead bat is a public-health matter), and two pest-industry pages on
-    // how long the smell lasts. Owner's facts (Oct 19-21 2026): pickup is its
-    // own job, inside or outside the house; nothing is sealed as part of it,
-    // so the copy has no guarantee line and offers sealing as separate work;
-    // a stuck or injured animal that cannot move is also our job; street and
-    // road removals are the city's; no smell-removal promises.
+    // how long the smell lasts. Rewritten Dec 10 2026 in GNW Website 41 to
+    // the owner's rule of Dec 2 2026: dead animals outside, under a deck, and
+    // inside the house only where they can simply be picked up; NONE in walls
+    // and NONE in attics; no dead pets; street and road removals are the
+    // city's (ads chat note, ADS 80, Dec 7: remove the wall and duct wording;
+    // owner, Dec 10, 6:06 PM: "Yeah, full rewrite."). For a smell from a wall
+    // or the attic the page offers finding the way in and pricing the sealing
+    // (owner, Dec 10, 6:08 PM: option A), "from the outside", never a promise
+    // to go into the attic (owner, Dec 10, 12:41 AM: no attic promises).
+    // Nothing is sealed as part of a pickup, so there is no guarantee line;
+    // a stuck or injured animal that cannot move is also our job; no
+    // smell-removal promises. Title, H1, URL and the 311 line are unchanged.
     slug: "dead-animal-removal",
     subhead:
-      "A dead raccoon or squirrel in the attic, inside a wall, in a vent or under the deck. We find where it died, remove it and clean the spot, on your property in Toronto and across the GTA.",
+      "A dead raccoon, squirrel or skunk in the yard, in a window well, in the garage or under the deck. We pick it up, take it away and clean the spot, on your property in Toronto and across the GTA.",
     // Owner, Oct 22 2026: no lifetime guarantee on this page (nothing is
     // sealed as part of the job), so the trust row shows insurance and 24/7
     // only and the page has no sealing-and-repair block.
@@ -465,78 +472,74 @@ export const SITUATIONS: SituationContent[] = [
     sections: [
       {
         // First section (owner's yes, Nov 3 2026, 6:40 PM, GNW Website 21, after
-        // the ads chat's Quality Score read: the page opened with three sections
-        // about the smell before it said what we do; the service and the areas
-        // now come first for "dead animal removal toronto").
+        // the ads chat's Quality Score read): the service and the areas come
+        // first for "dead animal removal toronto". Heading unchanged Dec 10.
         heading: "Dead animal removal in Toronto and the GTA",
         paragraphs: [
-          "Call when the smell, the flies or a sudden silence in the attic tells you something has died in the house. We come out the same day, at any hour, find the animal, take it out and clean the spot where it died. Most of these jobs are done in one visit.",
+          "Call when there's a dead animal on your property and you'd rather not be the one to pick it up. We come out the same day, at any hour, bag it, take it away and disinfect the spot where it was lying. Most pickups are done in one visit.",
           "We cover Toronto, including North York, Etobicoke and Scarborough, and across the GTA in Markham, Vaughan, Mississauga and the rest of Peel, York and Durham Region. The price is explained before anything is touched.",
+        ],
+      },
+      {
+        heading: "What we pick up",
+        paragraphs: [
+          "Outside: an animal lying in the yard, beside the house, in a window well or under the deck. A deck that sits low to the ground takes longer, because someone has to get down and reach in, and we tell you that before we start.",
+          "Inside: an animal you can see and get to, on the garage floor, in the basement or in a room. If it can be picked up without opening anything, we pick it up.",
+          "Wild animals only. We don't pick up pets.",
         ],
       },
       {
         heading: "The smell of a dead animal in the house",
         paragraphs: [
           "It usually starts as a faint, sweetish, rotten smell in one room that you can't trace to the garbage or the drains. Over a day or two it gets stronger, it's worse in the afternoon when the house warms up, and it seems to come from a wall, a ceiling or a vent rather than from anything in the room.",
-          "Two other signs often go with it. Flies gather at one window or around one spot, because they have found the animal before you have. And the scratching or scurrying you were hearing a few days ago has gone quiet. A squirrel that was running through the attic at dawn and then stopped, followed by a smell a few days later, is a typical sequence.",
-          "A pet is often the first to notice. A dog or cat that keeps sniffing at one spot on a wall or at the bottom of a vent is usually pointing at the place.",
+          "Two other signs often go with it. Flies gather at one window or around one spot. And the scratching or scurrying you were hearing a few days ago has gone quiet.",
         ],
       },
       {
-        heading: "Where dead animals turn up",
+        heading: "If the smell is coming from a wall or the attic",
         paragraphs: [
-          "Inside a house, the animal is most often a squirrel or a raccoon, and most often in the attic or in a wall. Squirrels fall into wall cavities from the attic and can't climb back out. Raccoons that were living in the attic sometimes die there, especially an old animal or one that was sick, and a young one can be left behind when its mother is gone.",
-          "The other places are the chimney, a dryer or bathroom vent and the duct behind it, the space above a garage ceiling, and a crawl space. Outside, a dead animal is found under the deck or shed, in a window well, in the garage or lying in the yard, where it's easy to see but no one wants to pick up.",
-          "If a dead animal is inside a wall or a vent, it almost always got into the house through a gap in the roof, the soffit or a vent cover. Finding that gap is part of the job, because the next animal will use it too.",
+          "We don't remove dead animals from inside walls or from attics.",
+          "What we can do is close the way in. An animal that died in a wall or an attic got into the house through a gap in the roof, the soffit or a vent cover, and that gap is still open. We come out, find it from the outside and give you a price to seal it, so the next animal doesn't use it. Sealing is covered under [damage repair](/wildlife/damage-repair). If you're still hearing movement, there are live animals in there too, and [raccoon removal](/wildlife/raccoons) and [squirrel removal](/wildlife/squirrels) explain how they come out first.",
         ],
       },
       {
-        heading: "Why the smell lasts so long",
+        heading: "How long the smell lasts",
         paragraphs: [
-          "The smell comes from the body breaking down, and it lasts as long as the body stays moist. A small animal in a warm wall may stop smelling in a week or so; a raccoon can take several weeks, and it fades slowly as the body dries out. Warmth makes it stronger and faster, which is why the smell is worst on a warm afternoon or when the heating comes on.",
-          "Waiting for it to pass is an option people try. The trouble is that a raccoon takes weeks, the flies keep coming, and the stain and the smell soak into insulation, drywall and framing the longer it stays. Taking the animal out is the only thing that ends it quickly; once it's out and the spot is cleaned, the smell left in the room fades on its own over the following days.",
-          "Inside a wall, the animal usually has to be reached through a small opening cut into the drywall at the right spot. We work out where it is first, from the smell, the flies and where it was last heard, so the opening is cut once, in the right place, and not three times along the wall.",
+          "The smell comes from the body breaking down, and it lasts as long as the body stays moist. A small animal in a warm wall may stop smelling in a week or so. A raccoon can take several weeks. Warmth makes it stronger, which is why it's worst on a warm afternoon or when the heating comes on.",
+          "When the animal is somewhere we can pick it up, taking it out ends the smell fastest: once it's gone and the spot is disinfected, what's left fades over the following days. Open the windows when you can.",
         ],
       },
       {
         heading: "Your property, not the road",
         paragraphs: [
           "A dead animal on a road, a sidewalk or in a park is the city's to pick up. In Toronto, the City collects large dead animals such as raccoons and skunks from public property through 311, and can sometimes help with one lying in the open on private property, though pick-up times vary and small animals such as squirrels are not collected at all. Each city and town in the GTA has its own version of this rule.",
-          "What no city service does is come into your house for it. Nobody from 311 will go up into the attic, cut into a wall, reach into a chimney or a dryer vent, crawl under the deck, or clean and disinfect the spot afterwards. That is the part we do: a dead animal on your property, inside the house or out, found, removed and the place it died cleaned up.",
+          "Nobody from 311 will crawl under your deck for it, lift it out of a window well, or disinfect the spot afterwards. That is the part we do.",
         ],
       },
       {
-        heading: "Keep your distance until it's out",
+        heading: "Keep your distance until it's gone",
         paragraphs: [
-          "Don't handle a dead wild animal with bare hands, and keep children and pets away from it. A raccoon's droppings around the spot can carry roundworm eggs, and any carcass draws flies and then maggots within a day or two in warm weather. Close the room off if the smell is bad, open a window, and leave the wall and the attic alone; there's no need to go up and look.",
+          "Don't handle a dead wild animal with bare hands, and keep children and pets away from it. A raccoon's droppings around the spot can carry roundworm eggs, and any dead animal draws flies and then maggots within a day or two in warm weather.",
           "A dead bat is a special case. Never touch a bat, alive or dead. If a bat is found in a room where someone was sleeping, or there is any chance a person or a pet had contact with it, call 311 or Toronto Public Health before anything else, because the bat may need to be sent for rabies testing.",
           "If the animal is not dead but sick, injured or stuck and unable to move, we can still come and remove it from your property. We are not a wildlife rescue, so we don't take in or treat animals, but we will get it out of your house or your yard.",
         ],
       },
-      {
-        heading: "After the animal is out",
-        paragraphs: [
-          "The spot where the animal died is cleaned and disinfected. If it was lying on attic insulation, the soiled insulation comes out with it. Inside a wall, the cavity is cleaned through the opening we made, and the opening is closed up afterwards.",
-          "The way in is a separate question. An animal that died in your attic or a wall got in through a gap somewhere, and that gap is still open. Removing the animal doesn't close it; we tell you where it is, and if you'd like, we seal it and repair the damage around it on the same visit. Sealing is covered under [damage repair](/wildlife/damage-repair), and if there are still live animals in the house, [raccoon removal](/wildlife/raccoons) and [squirrel removal](/wildlife/squirrels) explain how they come out first.",
-        ],
-      },
     ],
     visitSteps: [
-      { term: "On arrival", detail: "We find where the animal is from the smell, the flies and where it was last heard, and check how it got in." },
-      { term: "During the visit", detail: "The animal is removed and bagged, and the spot it died in is cleaned and disinfected." },
-      { term: "Before we leave", detail: "We'll explain what we found, what we did, and where the animal got in." },
+      { term: "On arrival", detail: "We look at where the animal is and how hard it is to reach, and tell you the price." },
+      { term: "During the visit", detail: "The animal is bagged and removed, and the spot is disinfected." },
+      { term: "Before we leave", detail: "We explain what we did and anything we noticed about how it got there." },
     ],
     process: {
+      // Heading kept from the Oct 22 page (it carries the search phrase).
       heading: "How dead animal removal works",
-      intro:
-        "Most of the job is finding the animal. Once we know where it is, getting it out and cleaning the spot is usually done in one visit.",
+      intro: "Most pickups are one short visit.",
       steps: [
-        "We find where the animal is: in the attic, in a wall cavity, in a chimney or vent, or under a deck or shed.",
-        "If it's inside a wall or a duct, we open the smallest space needed to reach it, in the right place.",
+        "You tell us where the animal is. A photo helps.",
+        "We tell you the price before any work begins.",
         "The animal is removed from your property in a sealed bag.",
-        "The spot is cleaned and disinfected, and any insulation it was lying on is taken out.",
-        "The opening we made is closed up again.",
-        "We show you where the animal got in. Sealing that entry point, with the repair around it, is separate work that we can do on the same visit.",
+        "The spot where it was lying is disinfected.",
+        "If the animal was inside the house and we can see how it got in, we show you. Sealing that gap is separate work that we can do on the same visit.",
       ],
       outro: "Pickups happen the same day, at any hour, and someone answers the phone 24 hours a day, 7 days a week.",
     },
@@ -545,22 +548,25 @@ export const SITUATIONS: SituationContent[] = [
       {
         question: "Isn't dead animal removal the city's job?",
         answer:
-          "On a road, a sidewalk or in a park, yes: in Toronto you call 311, and other GTA cities have their own service. On your property it depends, and no city crew will go into your attic, open a wall or reach into a vent. That's what we're for.",
+          "On a road, a sidewalk or in a park, yes: in Toronto you call 311, and other GTA cities have their own service. On your property it depends, and no city crew will crawl under your deck or disinfect the spot afterwards. That's what we're for.",
       },
       {
-        question: "How do you find a dead animal inside a wall?",
+        question: "Do you remove dead animals from inside walls or attics?",
         answer:
-          "From the smell, which is strongest closest to the animal, from where flies are gathering, and from where you last heard it moving. Those three usually narrow it down to one section of wall or ceiling, and we open only that spot.",
+          "No. We pick up dead animals outside, under decks, and inside the house where they can be reached without opening anything. If the smell is coming from a wall or the attic, we can come out, find how the animal got in and give you a price to seal that gap.",
       },
       {
-        question: "Do you have to cut into the wall?",
-        answer:
-          "If the animal is inside a wall or a duct, usually yes: a small opening at the right spot is the only way to reach it. We make it as small as possible, clean the cavity through it and close it up afterwards.",
+        question: "Do you pick up a dead animal under a deck?",
+        answer: "Yes. A low deck takes longer because we have to get down and reach in. We tell you the price before we start.",
+      },
+      {
+        question: "Do you pick up dead pets?",
+        answer: "No. We remove wild animals only.",
       },
       {
         question: "Will the smell go away once the animal is removed?",
         answer:
-          "Yes. The smell comes from the body, so once it's out and the spot is cleaned and disinfected, what's left in the room fades over the following days. Open the windows when you can; it goes faster with fresh air.",
+          "Yes. The smell comes from the body, so once it's out and the spot is disinfected, what's left fades over the following days. Open the windows when you can.",
       },
       {
         question: "Is a dead raccoon dangerous to handle?",
@@ -580,12 +586,12 @@ export const SITUATIONS: SituationContent[] = [
       {
         question: "Do you seal the way the animal got in?",
         answer:
-          "Removing the animal and sealing the entry point are two separate jobs, and we can do both on the same visit. Sealing, and the repair around it, is explained on the damage repair page.",
+          "Picking up the animal and sealing an entry point are two separate jobs, and we can do both on the same visit. Sealing, and the repair around it, is explained on the damage repair page.",
       },
       {
         question: "How much does dead animal removal cost?",
         answer:
-          "It depends on whether the animal is inside the house or outside, and on whether a wall or a duct has to be opened to reach it. We explain the price first, before any work begins.",
+          "It depends on where the animal is and how hard it is to reach: lying in the yard is one price, low under a deck is another. We explain the price first, before any work begins.",
       },
       INSURANCE_FAQ,
       {
