@@ -453,6 +453,9 @@ export const SITUATIONS: SituationContent[] = [
     // or the attic the page offers finding the way in and pricing the sealing
     // (owner, Dec 10, 6:08 PM: option A), "from the outside", never a promise
     // to go into the attic (owner, Dec 10, 12:41 AM: no attic promises).
+    // The page says what we do and never what we don't (owner, Dec 10,
+    // 6:53 PM: "We don't need to mention stuff we don't."): no "we don't
+    // remove" line and no pets line or question.
     // Nothing is sealed as part of a pickup, so there is no guarantee line;
     // a stuck or injured animal that cannot move is also our job; no
     // smell-removal promises. Title, H1, URL and the 311 line are unchanged.
@@ -483,9 +486,8 @@ export const SITUATIONS: SituationContent[] = [
       {
         heading: "What we pick up",
         paragraphs: [
-          "Outside: an animal lying in the yard, beside the house, in a window well or under the deck. A deck that sits low to the ground takes longer, because someone has to get down and reach in, and we tell you that before we start.",
+          "Outside: a raccoon, squirrel, skunk or other wild animal lying in the yard, beside the house, in a window well or under the deck. A deck that sits low to the ground takes longer, because someone has to get down and reach in, and we tell you that before we start.",
           "Inside: an animal you can see and get to, on the garage floor, in the basement or in a room. If it can be picked up without opening anything, we pick it up.",
-          "Wild animals only. We don't pick up pets.",
         ],
       },
       {
@@ -498,8 +500,7 @@ export const SITUATIONS: SituationContent[] = [
       {
         heading: "If the smell is coming from a wall or the attic",
         paragraphs: [
-          "We don't remove dead animals from inside walls or from attics.",
-          "What we can do is close the way in. An animal that died in a wall or an attic got into the house through a gap in the roof, the soffit or a vent cover, and that gap is still open. We come out, find it from the outside and give you a price to seal it, so the next animal doesn't use it. Sealing is covered under [damage repair](/wildlife/damage-repair). If you're still hearing movement, there are live animals in there too, and [raccoon removal](/wildlife/raccoons) and [squirrel removal](/wildlife/squirrels) explain how they come out first.",
+          "An animal that died in a wall or an attic got into the house through a gap in the roof, the soffit or a vent cover, and that gap is still open. We come out, find it from the outside and give you a price to seal it, so the next animal doesn't use it. Sealing is covered under [damage repair](/wildlife/damage-repair). If you're still hearing movement, there are live animals in there too, and [raccoon removal](/wildlife/raccoons) and [squirrel removal](/wildlife/squirrels) explain how they come out first.",
         ],
       },
       {
@@ -551,17 +552,13 @@ export const SITUATIONS: SituationContent[] = [
           "On a road, a sidewalk or in a park, yes: in Toronto you call 311, and other GTA cities have their own service. On your property it depends, and no city crew will crawl under your deck or disinfect the spot afterwards. That's what we're for.",
       },
       {
-        question: "Do you remove dead animals from inside walls or attics?",
+        question: "What if the smell is coming from a wall or the attic?",
         answer:
-          "No. We pick up dead animals outside, under decks, and inside the house where they can be reached without opening anything. If the smell is coming from a wall or the attic, we can come out, find how the animal got in and give you a price to seal that gap.",
+          "The animal got into the house through a gap in the roof, the soffit or a vent cover. We come out, find that gap from the outside and give you a price to seal it.",
       },
       {
         question: "Do you pick up a dead animal under a deck?",
         answer: "Yes. A low deck takes longer because we have to get down and reach in. We tell you the price before we start.",
-      },
-      {
-        question: "Do you pick up dead pets?",
-        answer: "No. We remove wild animals only.",
       },
       {
         question: "Will the smell go away once the animal is removed?",
