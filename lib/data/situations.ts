@@ -455,7 +455,9 @@ export const SITUATIONS: SituationContent[] = [
     // to go into the attic (owner, Dec 10, 12:41 AM: no attic promises).
     // The page says what we do and never what we don't (owner, Dec 10,
     // 6:53 PM: "We don't need to mention stuff we don't."): no "we don't
-    // remove" line and no pets line or question.
+    // remove" line for walls and attics. Pets are the exception (owner,
+    // Dec 10, 7:02 PM: for pets we can say we don't): the pets line and the
+    // pets question stay.
     // Nothing is sealed as part of a pickup, so there is no guarantee line;
     // a stuck or injured animal that cannot move is also our job; no
     // smell-removal promises. Title, H1, URL and the 311 line are unchanged.
@@ -488,6 +490,7 @@ export const SITUATIONS: SituationContent[] = [
         paragraphs: [
           "Outside: a raccoon, squirrel, skunk or other wild animal lying in the yard, beside the house, in a window well or under the deck. A deck that sits low to the ground takes longer, because someone has to get down and reach in, and we tell you that before we start.",
           "Inside: an animal you can see and get to, on the garage floor, in the basement or in a room. If it can be picked up without opening anything, we pick it up.",
+          "Wild animals only. We don't pick up pets.",
         ],
       },
       {
@@ -559,6 +562,10 @@ export const SITUATIONS: SituationContent[] = [
       {
         question: "Do you pick up a dead animal under a deck?",
         answer: "Yes. A low deck takes longer because we have to get down and reach in. We tell you the price before we start.",
+      },
+      {
+        question: "Do you pick up dead pets?",
+        answer: "No. We remove wild animals only.",
       },
       {
         question: "Will the smell go away once the animal is removed?",
