@@ -9,7 +9,9 @@ import { trackAdsConversion, trackEvent } from "@/lib/analytics";
 import { getPhone, getSameDayMessage } from "@/lib/config/resolvers";
 import { ANALYTICS, BRAND } from "@/lib/config/site";
 import {
+  BEST_TIMES,
   FIELD_LIMITS,
+  FOUND_US_OPTIONS,
   PHONE_TYPES,
   THANK_YOU_PATH,
   VALIDATED_FIELDS,
@@ -157,6 +159,8 @@ export function GetHelpForm() {
       location: String(data.get("location") ?? ""),
       animal: String(data.get("animal") ?? ""),
       whereActivity: String(data.get("whereActivity") ?? ""),
+      bestTime: String(data.get("bestTime") ?? ""),
+      foundUs: String(data.get("foundUs") ?? ""),
       description: String(data.get("description") ?? ""),
       consent: data.get("consent") === "on",
       company: String(data.get("company") ?? ""),
@@ -317,6 +321,23 @@ export function GetHelpForm() {
               {...describedBy("email")}
             />
           </Field>
+
+          <fieldset className="sm:col-span-2">
+            <legend className="mb-2 text-sm font-medium text-ink">
+              Best time to get back to you? <span className="font-normal text-stone-500">(optional)</span>
+            </legend>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {BEST_TIMES.map((time) => (
+                <label
+                  key={time}
+                  className="flex cursor-pointer items-center gap-2.5 rounded-sm border border-stone-400 bg-bone-50 px-4 py-3 text-[15px] text-ink transition-colors hover:border-stone-500 has-[:checked]:border-pine-600 has-[:checked]:bg-pine-50"
+                >
+                  <input type="radio" name="bestTime" value={time} className="h-4 w-4 shrink-0 accent-pine-600" />
+                  {time}
+                </label>
+              ))}
+            </div>
+          </fieldset>
         </div>
       </FormSection>
 
@@ -374,6 +395,17 @@ export function GetHelpForm() {
           <div className="sm:col-span-2">
             <PhotoUpload photos={photos} onChange={setPhotos} onBusyChange={setPhotosBusy} disabled={busy} />
           </div>
+
+          <Field label="How did you find us?" htmlFor="foundUs" optional className="sm:col-span-2">
+            <select id="foundUs" name="foundUs" defaultValue="" className={inputClass(false)}>
+              <option value="">Choose one</option>
+              {FOUND_US_OPTIONS.map((opt) => (
+                <option key={opt} value={opt}>
+                  {opt}
+                </option>
+              ))}
+            </select>
+          </Field>
         </div>
       </FormSection>
 

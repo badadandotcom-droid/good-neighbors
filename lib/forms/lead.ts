@@ -16,6 +16,25 @@ export function isPhoneType(value: unknown): value is PhoneType {
   return typeof value === "string" && (PHONE_TYPES as readonly string[]).includes(value);
 }
 
+/** Answers to the optional "Best time to get back to you?" question, as they appear in the lead email. */
+export const BEST_TIMES = ["Any time, even late", "Mornings", "Afternoons", "Evenings"] as const;
+
+/** Answers to the optional "How did you find us?" question, as they appear in the lead email. */
+export const FOUND_US_OPTIONS = [
+  "Google search",
+  "Google Maps",
+  "ChatGPT or another AI",
+  "Google ad",
+  "Friend or neighbour",
+  "Sign or sticker",
+  "Other",
+] as const;
+
+/** Keeps only an answer from the given list, so the lead email never carries free text here. */
+export function pickOption(value: unknown, options: readonly string[]): string | undefined {
+  return typeof value === "string" && options.includes(value) ? value : undefined;
+}
+
 /** Longest accepted value per field; the form's inputs stop at the same lengths. */
 export const FIELD_LIMITS = { name: 200, phone: 40, description: 2000 } as const;
 

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { CONTACT, DEFAULT_PHONE } from "@/lib/config/site";
-import { isPhoneType, validateLead, type PhoneType } from "@/lib/forms/lead";
+import { BEST_TIMES, FOUND_US_OPTIONS, isPhoneType, pickOption, validateLead, type PhoneType } from "@/lib/forms/lead";
 import { PHOTO_LIMITS, PHOTOS_FAILED_NOTE } from "@/lib/photos/limits";
 
 /**
@@ -34,6 +34,10 @@ interface GetHelpPayload {
   location?: string;
   animal?: string;
   whereActivity?: string;
+  /** Optional answer to "Best time to get back to you?". */
+  bestTime?: string;
+  /** Optional answer to "How did you find us?". */
+  foundUs?: string;
   description: string;
   consent: boolean;
   /** Honeypot field — real users never populate this. */
@@ -82,6 +86,8 @@ async function sendLeadEmail(lead: GetHelpPayload, photos: Photo[], photosNote: 
     `Location: ${optional(lead.location)}`,
     `Animal: ${optional(lead.animal)}`,
     `Where: ${optional(lead.whereActivity)}`,
+    `Best time to reply: ${optional(lead.bestTime)}`,
+    `How they found us: ${optional(lead.foundUs)}`,
     "",
     "What's happening:",
     lead.description.trim(),
@@ -199,6 +205,8 @@ export async function POST(request: Request) {
     location: text(body.location),
     animal: text(body.animal),
     whereActivity: text(body.whereActivity),
+    bestTime: pickOption(body.bestTime, BEST_TIMES),
+    foundUs: pickOption(body.foundUs, FOUND_US_OPTIONS),
     description: body.description as string,
     consent: true,
   };
