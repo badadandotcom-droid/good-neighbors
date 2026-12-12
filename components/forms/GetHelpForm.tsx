@@ -10,6 +10,7 @@ import { getPhone, getSameDayMessage } from "@/lib/config/resolvers";
 import { ANALYTICS, BRAND } from "@/lib/config/site";
 import {
   BEST_TIMES,
+  BEST_TIME_ASAP,
   FIELD_LIMITS,
   FOUND_US_OPTIONS,
   PHONE_TYPES,
@@ -326,14 +327,26 @@ export function GetHelpForm() {
             <legend className="mb-2 text-sm font-medium text-ink">
               Best time to get back to you? <span className="font-normal text-stone-500">(optional)</span>
             </legend>
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {/* One per row on a phone (the longest word must never clip), three across from sm up. */}
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-3 sm:gap-3">
               {BEST_TIMES.map((time) => (
                 <label
                   key={time}
-                  className="flex cursor-pointer items-center gap-2.5 rounded-sm border border-stone-400 bg-bone-50 px-4 py-3 text-[15px] text-ink transition-colors hover:border-stone-500 has-[:checked]:border-pine-600 has-[:checked]:bg-pine-50"
+                  className={cn(
+                    "flex cursor-pointer items-center gap-2.5 rounded-sm border border-stone-400 bg-bone-50 px-4 py-2.5 text-[15px] text-ink transition-colors hover:border-stone-500 has-[:checked]:border-pine-600 has-[:checked]:bg-pine-50 sm:py-3",
+                    time === BEST_TIME_ASAP && "sm:col-span-3",
+                  )}
                 >
                   <input type="radio" name="bestTime" value={time} className="h-4 w-4 shrink-0 accent-pine-600" />
-                  {time}
+                  {time === BEST_TIME_ASAP ? (
+                    // Two set lines, so the long answer never breaks mid-phrase on a narrow phone.
+                    <span>
+                      <span className="block">As soon as possible</span>
+                      <span className="block text-[13px] text-ink-700">Even late at night</span>
+                    </span>
+                  ) : (
+                    time
+                  )}
                 </label>
               ))}
             </div>

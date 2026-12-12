@@ -17,7 +17,10 @@ export function isPhoneType(value: unknown): value is PhoneType {
 }
 
 /** Answers to the optional "Best time to get back to you?" question, as they appear in the lead email. */
-export const BEST_TIMES = ["Any time, even late", "Mornings", "Afternoons", "Evenings"] as const;
+export const BEST_TIMES = ["As soon as possible, even late at night", "Mornings", "Afternoons", "Evenings"] as const;
+
+/** The answer that tells the office a late-night call or text back is welcome; it gets a full-width row on the form. */
+export const BEST_TIME_ASAP = BEST_TIMES[0];
 
 /** Answers to the optional "How did you find us?" question, as they appear in the lead email. */
 export const FOUND_US_OPTIONS = [
