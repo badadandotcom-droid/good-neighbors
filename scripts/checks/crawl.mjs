@@ -73,7 +73,7 @@ function normalize(html) {
 // else (no regular price on it); every other page keeps the
 // no-dollar-figure rule. (The November special page, $699, came down Dec 1
 // 2026; /november-special now redirects to the attic page.)
-const EXTRA_PATHS = ["/december-special"];
+const EXTRA_PATHS = ["/december-special", "/raccoon-eviction"];
 // /block-and-lock (owner, Nov 23-24 2026) is the one page that may say "block and lock".
 const ALLOWED_FIGURES = { "/december-special": [/\$999\b/g], "/block-and-lock": [/block and lock/gi] };
 
