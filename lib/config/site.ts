@@ -151,9 +151,9 @@ export const ALWAYS_ON_CALL = {
  * Owner, Oct 27 2026 (via the ads chat, ADS 27): the listing has real reviews
  * now, so the rating is shown near the Call button on the homepage and every
  * landing page, linked to the Google listing so people can read the reviews.
- * The line reads "4.9 on Google · Read our reviews": the real rating, and NO
+ * The line reads "5.0 on Google · Read our reviews": the real rating, and NO
  * review count (owner, Nov 12 2026: "No count"; the count went stale with
- * every new review). The stars fill to the rating, so 4.9 is not drawn as a
+ * every new review). The stars fill to the rating, so a 4.9 is not drawn as a
  * flat 5. Update `rating` when Google's rounded figure moves, and set
  * `enabled` to false rather than show a number that is not true. No review
  * widgets. Customer testimonials are a separate thing, allowed under the

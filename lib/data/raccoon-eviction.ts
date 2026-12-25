@@ -3,9 +3,10 @@
  * RACCOON EVICTION NOTICE: the page raccoonproblem.ca opens
  * ============================================================================
  * Owner's calls: the yard sign reads "RACCOON / EVICTION NOTICE", "To the
- * raccoon family living here rent-free:", "You have three nights to vacate.",
- * "No forwarding address." (Street Marketing 1-3, Dec 5-6 2026; "three nights"
- * is a joke to the raccoons, not a timing promise). raccoonproblem.ca sends
+ * raccoon family living here rent-free:", "Your time here is up.",
+ * "No forwarding address." (Street Marketing 1-3, Dec 5-6 2026; the middle line
+ * changed on the sign Dec 16 2026 and here Dec 24 2026, owner: "The sign has
+ * changed."). raccoonproblem.ca and raccoonproblem.com send
  * people who saw a sign straight here (owner, Dec 14 2026, 12:30 AM: "I choose
  * B", the special page first). Wording approved Dec 14 2026, 7:02 AM, in GNW
  * Website 44 ("yes n yes"; draft in the Project doc
@@ -28,7 +29,7 @@ export const RACCOON_EVICTION = {
   h1: "Raccoon Eviction Notice",
   notice: [
     "To the raccoon family living here rent-free:",
-    "You have three nights to vacate.",
+    "Your time here is up.",
     "No forwarding address.",
   ],
   servedBy: ["Served by Good Neighbors Wildlife", "Humane wildlife removal"],
