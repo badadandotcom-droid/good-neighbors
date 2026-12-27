@@ -7,13 +7,13 @@ export type PriceLineItem = {
 };
 
 export const PRICING: readonly PriceLineItem[] = [
-  { id: "visible-nest", label: "Visible / exposed nest", amount: 180 },
-  { id: "hidden-nest", label: "Hidden nest", amount: 250 },
-  { id: "additional-nest", label: "Each additional nest", amount: 100 },
+  { id: "visible-nest", label: "Visible / exposed nest", amount: 160 },
+  { id: "hidden-nest", label: "Hidden nest", amount: 220 },
+  { id: "additional-nest", label: "Each additional nest", amount: 90 },
   {
     id: "ladder-fee",
     label: "Ladder fees",
-    amount: 75,
+    amount: 65,
     note: [
       "For nests or entry points 10–25 ft high.",
       "Under 10 ft: included in your service price.",
@@ -21,6 +21,14 @@ export const PRICING: readonly PriceLineItem[] = [
     ],
   },
 ] as const;
+
+/**
+ * Every price on the site is shown as "$X plus HST" (owner, Nov 6 2026). Never the total with HST added.
+ */
+export const PLUS_HST = "plus HST" as const;
+
+/** Owner's standing discount (pricing rules, Nov 6 2026). Shown under the price lists. */
+export const SENIORS_DISCOUNT = "Seniors get 10% off." as const;
 
 /** One price line's amount by id. Throws at build time if the id is missing, so a renamed line fails loudly. */
 export function priceOf(id: string): number {

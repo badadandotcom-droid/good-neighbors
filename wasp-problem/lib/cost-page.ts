@@ -19,8 +19,8 @@ export const COST_PAGE = {
   href: "/wasp-nest-removal-cost",
   // The H1 is this phrase word for word, as is the start of the title.
   h1: "Wasp Nest Removal Cost",
-  metaTitle: `Wasp Nest Removal Cost: $${VISIBLE} Visible, $${HIDDEN} Hidden`,
-  metaDescription: `Wasp nest removal cost in Toronto & the GTA: $${VISIBLE} visible nest, $${HIDDEN} hidden nest, $${EXTRA} per extra nest. 90-day service guarantee. Call ${PHONE_TOLLFREE.display}.`,
+  metaTitle: `Wasp Nest Removal Cost: $${VISIBLE} Visible, $${HIDDEN} Hidden + HST`,
+  metaDescription: `Wasp nest removal cost in Toronto & the GTA: $${VISIBLE} visible nest, $${HIDDEN} hidden nest, $${EXTRA} per extra nest, plus HST. 90-day service guarantee. Call ${PHONE_TOLLFREE.display}.`,
 } as const;
 
 /** The price list's plain-language lines. Visible/hidden reuse the wording shown in the homepage pricing table. */
@@ -63,7 +63,7 @@ export const COST_QUOTED_SEPARATELY = [
 export const COST_FAQS = [
   {
     q: "How much does wasp nest removal cost?",
-    a: `A visible nest is $${VISIBLE} and a hidden nest is $${HIDDEN}. Each additional nest is $${EXTRA}. If the nest or entry point is 10–25 ft up, there is a $${LADDER} ladder fee; under 10 ft is included in your service price, and over 25 ft is quoted separately. We confirm your total price before starting work.`,
+    a: `A visible nest is $${VISIBLE} and a hidden nest is $${HIDDEN}. Each additional nest is $${EXTRA}. If the nest or entry point is 10–25 ft up, there is a $${LADDER} ladder fee; under 10 ft is included in your service price, and over 25 ft is quoted separately. All prices are plus HST. We confirm your total price before starting work.`,
   },
   {
     q: "How do I get an exact price for my home?",
@@ -75,11 +75,11 @@ export const COST_FAQS = [
   },
   {
     q: "Do you charge extra for a ladder?",
-    a: `If the nest or entry point is 10–25 ft up, there is a $${LADDER} ladder fee. Under 10 ft it is included in your service price, and over 25 ft is quoted separately.`,
+    a: `If the nest or entry point is 10–25 ft up, there is a $${LADDER} ladder fee, plus HST. Under 10 ft it is included in your service price, and over 25 ft is quoted separately.`,
   },
   {
     q: "What if there is more than one nest?",
-    a: `Each additional nest is $${EXTRA}. We confirm your total price, including any required ladder fees, before starting work.`,
+    a: `Each additional nest is $${EXTRA} plus HST. We confirm your total price, including any required ladder fees, before starting work.`,
   },
   {
     q: "Are commercial properties priced the same way?",

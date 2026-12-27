@@ -58,7 +58,7 @@ export const BEE_PAGE: ProblemPageContent = {
   ctaId: "bee",
   h1: "Bee Removal",
   metaTitle: "Bee Removal in Toronto & the GTA",
-  metaDescription: `Bee removal in Toronto & the GTA: bees in a wall, soffit, the ground or boring into wood. $${VISIBLE} visible nest, $${HIDDEN} hidden nest. Call ${PHONE_TOLLFREE.display}.`,
+  metaDescription: `Bee removal in Toronto & the GTA: bees in a wall, soffit, the ground or boring into wood. $${VISIBLE} visible nest, $${HIDDEN} hidden nest, plus HST. Call ${PHONE_TOLLFREE.display}.`,
 
   intro: {
     title: "Bees in a Wall, Soffit or the Ground? We Remove Them",
@@ -126,7 +126,7 @@ export const BEE_PAGE: ProblemPageContent = {
   faqs: [
     {
       q: "How much does bee removal cost?",
-      a: `Our residential prices work the same way for bees as for any nest: a visible nest is $${VISIBLE} and a hidden nest is $${HIDDEN}. ${forBees(NEST_TYPE_EXPLANATION.hidden)} Each additional nest is $${EXTRA}, and a nest or entry point 10–25 ft up adds a $${LADDER} ladder fee. We confirm your total price before starting work.`,
+      a: `Our residential prices work the same way for bees as for any nest: a visible nest is $${VISIBLE} and a hidden nest is $${HIDDEN}. ${forBees(NEST_TYPE_EXPLANATION.hidden)} Each additional nest is $${EXTRA}, and a nest or entry point 10–25 ft up adds a $${LADDER} ladder fee. All prices are plus HST. We confirm your total price before starting work.`,
     },
     {
       q: "Can you get bees out of a wall?",

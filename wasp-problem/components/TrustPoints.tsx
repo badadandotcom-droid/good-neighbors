@@ -1,4 +1,4 @@
-import { PRICING } from "@/lib/pricing";
+import { PLUS_HST, PRICING } from "@/lib/pricing";
 import { GUARANTEE, INSURANCE } from "@/lib/site";
 
 export function Check() {
@@ -26,7 +26,7 @@ export function TrustPoints({ tone = "light" }: { tone?: "light" | "dark" }) {
     <a key="p" href="#pricing" className={link}>
       <span>
         Visible nest <strong className="font-extrabold">${PRICING[0].amount}</strong> &middot; Hidden nest{" "}
-        <strong className="font-extrabold">${PRICING[1].amount}</strong>
+        <strong className="font-extrabold">${PRICING[1].amount}</strong>, {PLUS_HST}
       </span>
     </a>,
     <a key="g" href="#guarantee" className={link}>

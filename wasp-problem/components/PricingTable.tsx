@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { PhoneLink } from "@/components/PhoneLink";
 import { SectionHeading } from "@/components/SectionHeading";
-import { PRICING, NEST_TYPE_EXPLANATION } from "@/lib/pricing";
+import { NEST_TYPE_EXPLANATION, PLUS_HST, PRICING, SENIORS_DISCOUNT } from "@/lib/pricing";
 import { TollFreeNumber } from "@/components/TollFreeNumber";
 import { COST_PAGE } from "@/lib/cost-page";
 
@@ -44,6 +44,7 @@ export function PricingTable({
               </dt>
               <dd className="shrink-0 font-display text-xl font-extrabold tracking-tight whitespace-nowrap">
                 ${item.amount}
+                <span className="ml-1.5 font-sans text-xs font-semibold tracking-normal text-muted">{PLUS_HST}</span>
               </dd>
             </div>
           ))}
@@ -62,7 +63,7 @@ export function PricingTable({
 
         <p className="mt-6 text-center text-sm leading-relaxed text-muted">
           More than one nest, or a nest that needs ladder access, adds to the total. We confirm
-          your total price, including any required ladder fees, before starting work.{" "}
+          your total price, including any required ladder fees, before starting work. {SENIORS_DISCOUNT}{" "}
           <strong className="font-bold text-ink">Commercial</strong> and institutional properties
           are quoted separately. See common jobs added up on our{" "}
           <Link

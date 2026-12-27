@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { PhoneLink } from "@/components/PhoneLink";
 import { TextLink } from "@/components/TextLink";
+import { BLOG } from "@/lib/blog/types";
 import { LANDING_PAGES } from "@/lib/landing-pages";
 import { INSURANCE, PHONE_LOCAL, PHONE_TOLLFREE } from "@/lib/site";
 
@@ -43,6 +44,11 @@ export function SiteFooter() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href={BLOG.href} prefetch={false} className={FOOTER_LINK}>
+                {BLOG.h1}
+              </Link>
+            </li>
           </ul>
         </nav>
 

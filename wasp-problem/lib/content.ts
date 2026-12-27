@@ -1,3 +1,4 @@
+import { priceOf } from "@/lib/pricing";
 import { PHONE_TOLLFREE } from "@/lib/site";
 
 /**
@@ -70,7 +71,7 @@ export const BASE_FAQS = [
 export const WHAT_WE_HANDLE = [
   {
     // Visible vs hidden is explained in the pricing section, where it drives
-    // the $180-or-$250 decision. Repeating it here read as padding.
+    // the visible-or-hidden price decision. Repeating it here read as padding.
     title: "Wasps & Hornets",
     body: "Active wasp and hornet nests around the home, treated at the source.",
   },
@@ -93,7 +94,7 @@ export const WHAT_WE_HANDLE_SCOPE_NOTE =
 export const HOMEPAGE_FAQS = [
   {
     q: "Can you help if I don't see the nest?",
-    a: "Yes. Many nests are hidden inside a soffit, wall void, or other opening — you don't need to see the nest itself, just where wasps are entering and leaving. That's treated as a hidden nest ($250).",
+    a: `Yes. Many nests are hidden inside a soffit, wall void, or other opening — you don't need to see the nest itself, just where wasps are entering and leaving. That's treated as a hidden nest ($${priceOf("hidden-nest")} plus HST).`,
   },
   {
     q: "Do you take the nest away?",
@@ -122,7 +123,7 @@ export const HOMEPAGE_FAQS = [
   },
   {
     q: "What affects the price?",
-    a: "Price depends on whether the nest is visible ($180) or hidden ($250), whether more than one nest needs treatment ($100 each), and how high the nest or entry point is — under 10 ft is included in your service price, 10–25 ft adds a $75 ladder fee, and over 25 ft is quoted separately.",
+    a: `Price depends on whether the nest is visible ($${priceOf("visible-nest")}) or hidden ($${priceOf("hidden-nest")}), whether more than one nest needs treatment ($${priceOf("additional-nest")} each), and how high the nest or entry point is — under 10 ft is included in your service price, 10–25 ft adds a $${priceOf("ladder-fee")} ladder fee, and over 25 ft is quoted separately. All prices are plus HST.`,
   },
   {
     q: "How quickly will the wasps be gone?",

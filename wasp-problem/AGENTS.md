@@ -53,7 +53,7 @@ These are not style preferences. Breaking one is a real-world problem for the ow
 7. **The word "can't" stays out of site copy.** Owner's preference, applies to user-
    facing text only.
 8. **It's a "90-day service guarantee", never a "warranty".** Don't change the
-   guarantee wording, the prices, or the "Simple. Fast. Local." heading.
+   guarantee wording, the prices (only the owner changes them; last change Nov 6 2026), or the "Simple. Fast. Local." heading.
 9. **Same-day service always carries "based on availability".** 24/7 is about
    answering phone calls, not texts and not arrival times. The one exception is the
    owner-specified homepage title, which says "24/7 Same-Day Service*" — the asterisk
@@ -67,11 +67,12 @@ These are not style preferences. Breaking one is a real-world problem for the ow
 - Toll-free **1-800-800-WASP** (1-800-800-9277) — primary, shown with `(9277)` under
   the letters via `components/TollFreeNumber.tsx`. Local **416-700-4259** — secondary,
   and the only textable number.
-- Pricing (`lib/pricing.ts`), displayed **without "+ HST"**: visible nest **$180**,
-  hidden **$250**, each additional nest **+$100**, ladder fees **+$75** (10–25 ft;
-  under 10 ft included; over 25 ft quoted separately).
-  The $180 is a deliberate loss-leader anchor so the site can say "transparent
-  pricing from $180" — do not "correct" it upward to match the others.
+- Pricing (`lib/pricing.ts`), changed by the owner Nov 6-7 2026 and put on the site Dec 26 2026: every price is
+  shown as "$X plus HST" (`PLUS_HST`), never the total with HST added. Visible nest **$160**, hidden **$220**,
+  each additional nest **+$90**, ladder fees **+$65** (10–25 ft; under 10 ft included; over 25 ft quoted
+  separately). Seniors get 10% off (`SENIORS_DISCOUNT`). Flat prices: never "from" or "starting at".
+  Before Nov 6 the list was $180 / $250 / $100 / $75 with tax included; the Oct 16 line below is from then
+  (a visible nest plus one extra is now $160 + $90, plus HST).
   Owner-confirmed Oct 16 (relayed by chat 5, his words): a visible nest plus one extra nest is $280 ($180 + $100);
   taking a visible nest down and away is part of the $180; the same price list applies in every city.
   Owner-confirmed Oct 19: bees are priced the same as wasps (same list, visible/hidden). Hornets and a nest in

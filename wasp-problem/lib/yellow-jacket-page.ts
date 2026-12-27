@@ -31,7 +31,7 @@ export const YELLOW_JACKET_PAGE: ProblemPageContent = {
   ctaId: "yellow-jacket",
   h1: "Yellow Jacket Removal",
   metaTitle: "Yellow Jacket Removal in Toronto & the GTA",
-  metaDescription: `Yellow jacket removal in Toronto & the GTA: nests in the ground, under steps and inside walls. $${VISIBLE} visible nest, $${HIDDEN} hidden nest. Call ${PHONE_TOLLFREE.display}.`,
+  metaDescription: `Yellow jacket removal in Toronto & the GTA: nests in the ground, under steps and inside walls. $${VISIBLE} visible nest, $${HIDDEN} hidden nest, plus HST. Call ${PHONE_TOLLFREE.display}.`,
 
   intro: {
     title: "Wasp Nest in the Ground? It’s Probably Yellow Jackets",
@@ -93,7 +93,7 @@ export const YELLOW_JACKET_PAGE: ProblemPageContent = {
   faqs: [
     {
       q: "How much does yellow jacket removal cost?",
-      a: `Yellow jacket nests are priced like any other wasp nest: a visible nest is $${VISIBLE} and a hidden nest is $${HIDDEN}. ${NEST_TYPE_EXPLANATION.hidden} Each additional nest is $${EXTRA}, and a nest or entry point 10–25 ft up adds a $${LADDER} ladder fee. We confirm your total price before starting work.`,
+      a: `Yellow jacket nests are priced like any other wasp nest: a visible nest is $${VISIBLE} and a hidden nest is $${HIDDEN}. ${NEST_TYPE_EXPLANATION.hidden} Each additional nest is $${EXTRA}, and a nest or entry point 10–25 ft up adds a $${LADDER} ladder fee. All prices are plus HST. We confirm your total price before starting work.`,
     },
     {
       q: "Are ground wasps the same as yellow jackets?",

@@ -1,6 +1,6 @@
 import { ContactActions } from "@/components/ContactActions";
 import { SectionHeading } from "@/components/SectionHeading";
-import { PRICING } from "@/lib/pricing";
+import { PLUS_HST, PRICING } from "@/lib/pricing";
 
 export const HIDDEN_NEST_ANCHOR = "hidden-nests";
 
@@ -28,7 +28,7 @@ export function HiddenNestSection() {
         </p>
         {hidden && (
           <p className="mt-4 text-sm font-semibold text-muted">
-            Hidden nest treatment is ${hidden.amount} —{" "}
+            Hidden nest treatment is ${hidden.amount} {PLUS_HST} —{" "}
             <a href="#pricing" className="text-ink underline decoration-yellow-deep decoration-2 underline-offset-4">
               see pricing
             </a>

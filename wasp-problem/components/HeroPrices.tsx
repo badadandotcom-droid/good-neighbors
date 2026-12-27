@@ -1,5 +1,5 @@
 import { Check } from "@/components/TrustPoints";
-import { PRICING } from "@/lib/pricing";
+import { PLUS_HST, PRICING } from "@/lib/pricing";
 import { GUARANTEE } from "@/lib/site";
 
 /**
@@ -20,12 +20,15 @@ export function HeroPrices() {
             <dt className="text-xs font-bold tracking-[0.12em] text-muted uppercase">
               {item.id === "visible-nest" ? "Visible nest" : "Hidden nest"}
             </dt>
-            <dd className="mt-1 font-display text-4xl font-black tracking-tight">${item.amount}</dd>
+            <dd className="mt-1 font-display text-4xl font-black tracking-tight">
+              ${item.amount}
+              <span className="mt-1 block font-sans text-xs font-bold tracking-normal text-muted">{PLUS_HST}</span>
+            </dd>
           </div>
         ))}
       </dl>
       <p className="mt-3 text-sm text-muted">
-        Each additional nest ${extra.amount} &middot; Ladder fee ${ladder.amount} (10&ndash;25 ft)
+        Each additional nest ${extra.amount} &middot; Ladder fee ${ladder.amount} (10&ndash;25 ft) &middot; All prices {PLUS_HST}
       </p>
 
       <p className="mt-3 flex items-center justify-center gap-2 text-sm font-semibold">

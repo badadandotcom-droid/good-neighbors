@@ -21,7 +21,7 @@ import {
   PRICE_DETAIL,
 } from "@/lib/cost-page";
 import { CITY_LOCATIONS } from "@/lib/locations";
-import { PRICING } from "@/lib/pricing";
+import { PLUS_HST, PRICING, SENIORS_DISCOUNT } from "@/lib/pricing";
 import { AVAILABILITY_24_7 } from "@/lib/site";
 import { REVIEWS } from "@/lib/testimonials";
 
@@ -89,13 +89,14 @@ export function CostPage() {
                 </dt>
                 <dd className="shrink-0 font-display text-xl font-extrabold tracking-tight whitespace-nowrap">
                   ${item.amount}
+                  <span className="ml-1.5 font-sans text-xs font-semibold tracking-normal text-muted">{PLUS_HST}</span>
                 </dd>
               </div>
             ))}
           </dl>
 
           <p className="mt-6 text-center text-sm leading-relaxed text-muted">
-            We confirm your total price, including any required ladder fees, before starting work.{" "}
+            We confirm your total price, including any required ladder fees, before starting work. {SENIORS_DISCOUNT}{" "}
             <strong className="font-bold text-ink">Commercial</strong> and institutional properties are quoted
             separately.
           </p>
@@ -127,6 +128,7 @@ export function CostPage() {
                 </span>
                 <span className="shrink-0 font-display text-xl font-extrabold tracking-tight whitespace-nowrap">
                   ${example.total}
+                  <span className="ml-1.5 font-sans text-xs font-semibold tracking-normal text-muted">{PLUS_HST}</span>
                 </span>
               </li>
             ))}
