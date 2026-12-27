@@ -50,7 +50,7 @@ export const WASP_NEST_IN_WALL_OR_SOFFIT: BlogPost = {
       title: "Why Wasps Nest in Walls and Soffits",
       blocks: [
         "The wasps that nest inside buildings are usually yellow jackets. In spring a single queen finds a small gap and starts a nest in the empty space behind it. It is dry, sheltered and out of sight.",
-        "The nest grows all summer. By August it can fill the space between the studs and hold a large colony, even though all you see from outside is a hole the width of a pencil.",
+        "The nest grows all summer. By August it can fill the space between the studs and hold a large colony, even though all you see from outside is a hole the width of a pencil or smaller.",
       ],
     },
     {
