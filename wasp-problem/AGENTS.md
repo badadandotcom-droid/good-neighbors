@@ -68,11 +68,11 @@ These are not style preferences. Breaking one is a real-world problem for the ow
   the letters via `components/TollFreeNumber.tsx`. Local **416-700-4259** — secondary,
   and the only textable number.
 - Pricing (`lib/pricing.ts`), changed by the owner Nov 6-7 2026 and put on the site Dec 26 2026: every price is
-  shown as "$X plus HST" (`PLUS_HST`), never the total with HST added. Visible nest **$160**, hidden **$220**,
+  shown as "$X plus HST" (`PLUS_HST`), never the total with HST added. Visible nest **$175** (owner, Dec 26 2026: "Let's make it 175"; it was $160 from Nov 6), hidden **$220**,
   each additional nest **+$90**, ladder fees **+$65** (10–25 ft; under 10 ft included; over 25 ft quoted
   separately). Seniors get 10% off (`SENIORS_DISCOUNT`). Flat prices: never "from" or "starting at".
   Before Nov 6 the list was $180 / $250 / $100 / $75 with tax included; the Oct 16 line below is from then
-  (a visible nest plus one extra is now $160 + $90, plus HST).
+  (a visible nest plus one extra is now $175 + $90, plus HST).
   Owner-confirmed Oct 16 (relayed by chat 5, his words): a visible nest plus one extra nest is $280 ($180 + $100);
   taking a visible nest down and away is part of the $180; the same price list applies in every city.
   Owner-confirmed Oct 19: bees are priced the same as wasps (same list, visible/hidden). Hornets and a nest in
