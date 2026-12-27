@@ -21,7 +21,7 @@ export const WASP_NEST_IN_WALL_OR_SOFFIT: BlogPost = {
   metaTitle: "Wasp Nest in the Wall or Soffit: What to Do",
   metaDescription:
     "Wasps going into a wall, soffit or attic in Toronto and the GTA? How to tell there is a nest inside, what not to do, and how a hidden wasp nest is treated.",
-  datePublished: "2026-12-26",
+  datePublished: "2026-12-27",
   summary:
     "Wasps going in and out of one spot on the house means the nest is inside. The signs to look for, the one thing never to do, and how a hidden nest is treated.",
 
