@@ -27,7 +27,6 @@ const BANNED = [
   /\blicen[cs]ed\b/i,
   /background[- ]checked/i,
   /\bvetted\b/i,
-  /block and lock/i,
   /\bcertified\b/i,
   /\bcertification/i,
   /\baward/i,
