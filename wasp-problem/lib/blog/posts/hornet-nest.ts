@@ -1,5 +1,5 @@
 import type { BlogPost } from "@/lib/blog/types";
-import { homepageFaq } from "@/lib/content";
+import { BASE_FAQS, homepageFaq } from "@/lib/content";
 import { COST_PAGE } from "@/lib/cost-page";
 import { NEST_TYPE_EXPLANATION, PLUS_HST, priceOf } from "@/lib/pricing";
 import { PHONE_TOLLFREE } from "@/lib/site";
@@ -18,6 +18,13 @@ const LADDER = priceOf("ladder-fee");
 const POST_1 = "/blog/how-to-get-rid-of-a-wasp-nest";
 const POST_2 = "/blog/wasp-nest-in-wall-or-soffit";
 const POST_3 = "/blog/wasps-in-the-ground";
+
+/** The site's approved "still seeing activity" answer, word for word. */
+function stillSeeingActivity(): string {
+  const item = BASE_FAQS.find((f) => f.q === "What if I still see activity?");
+  if (!item) throw new Error('BASE_FAQS has no question "What if I still see activity?"');
+  return item.a;
+}
 
 export const HORNET_NEST: BlogPost = {
   slug: "hornet-nest",
@@ -65,6 +72,20 @@ export const HORNET_NEST: BlogPost = {
       ],
     },
     {
+      title: "How Dangerous Are Bald-Faced Hornets?",
+      blocks: [
+        "Away from the nest, bald-faced hornets leave people alone. Close to it, they are among the most aggressive wasps in Ontario.",
+        {
+          list: [
+            "They defend the nest in numbers, and each one can sting again and again.",
+            "The sting is painful.",
+            "They will chase. Getting a few steps away is often not enough.",
+          ],
+        },
+        "If they come at you, leave fast and get indoors. Anyone who has trouble breathing or swelling of the face or throat after a sting needs 911 right away.",
+      ],
+    },
+    {
       title: "When to Leave a Hornet Nest Alone",
       blocks: [
         "Bald-faced hornets mostly ignore people until something disturbs the nest. A nest high in a tree at the back of the yard, well away from doors, paths and play areas, can often be left for the season.",
@@ -99,6 +120,8 @@ export const HORNET_NEST: BlogPost = {
         "We treat the nest itself, where the colony is. Nothing is sprayed across your yard or garden.",
         homepageFaq("Do you take the nest away?").a,
         homepageFaq("How quickly will the wasps be gone?").a,
+        "Bald-faced hornets are stubborn, more than most wasps. The ones that were out flying when the nest was treated keep coming back to the spot and trying again.",
+        stillSeeingActivity(),
         `Hornets are priced the same as wasps. A visible nest is $${VISIBLE} ${PLUS_HST}. ${NEST_TYPE_EXPLANATION.visible} When the nest is 10 to 25 ft up, the ladder fee of $${LADDER} ${PLUS_HST} is added. Over 25 ft is quoted separately. We confirm your total price on the phone before starting work.`,
         { guarantee: true },
         { link: { lead: "See common jobs added up on our", text: "wasp nest removal cost page", href: COST_PAGE.href } },
@@ -127,6 +150,10 @@ export const HORNET_NEST: BlogPost = {
     {
       q: "Is a bald-faced hornet really a hornet?",
       a: "Not strictly. It is a large black and white member of the yellow jacket family that builds its nest out in the open. Everyone calls it a hornet, and so do we.",
+    },
+    {
+      q: "Are bald-faced hornets aggressive?",
+      a: "Near their nest, yes. They defend it in numbers, they can sting more than once and they will chase. Away from the nest they mostly leave people alone.",
     },
     {
       q: "How big does a hornet nest get?",
