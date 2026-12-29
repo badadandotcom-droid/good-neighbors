@@ -75,8 +75,8 @@ These are not style preferences. Breaking one is a real-world problem for the ow
   (a visible nest plus one extra is now $175 + $90, plus HST).
   Owner-confirmed Oct 16 (relayed by chat 5, his words): a visible nest plus one extra nest is $280 ($180 + $100);
   taking a visible nest down and away is part of the $180; the same price list applies in every city.
-  Owner-confirmed Oct 19: bees are priced the same as wasps (same list, visible/hidden). Hornets and a nest in
-  the ground are still unasked; the list names no species, so assume the same unless he says otherwise.
+  Owner-confirmed Oct 19: bees are priced the same as wasps (same list, visible/hidden). Owner-confirmed Dec 28 2026: a nest
+  in the ground is the visible-nest price ("Ground nests are just all 175."); hornets take the wasp prices (Nov 6 2026).
 - 90-day guarantee (`GUARANTEE` in `lib/site.ts`): *"If wasps return to the nest we
   treated within 90 days, we come back and deal with it at no additional charge."*
   The owner chose this wording over alternatives. Don't re-litigate it.

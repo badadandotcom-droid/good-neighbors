@@ -1,21 +1,19 @@
 import type { BlogPost } from "@/lib/blog/types";
 import { homepageFaq } from "@/lib/content";
 import { COST_PAGE } from "@/lib/cost-page";
-import { NEST_TYPE_EXPLANATION, PLUS_HST, priceOf } from "@/lib/pricing";
+import { PLUS_HST, priceOf } from "@/lib/pricing";
 import { PHONE_TOLLFREE } from "@/lib/site";
 
 /**
  * Post 3 (customer post). Owns: ground nests, meaning a nest under the lawn, a garden bed, a step or a patio stone.
  * Do it yourself or call, store spray and the price list belong to post 1; hidden nests in the house belong to post 2.
  * /yellow-jacket-removal is the landing page for ground-wasp searches: this post links to it and does not repeat it.
- * No sentence here says which price a ground nest takes: the owner has not said, so both prices are shown
- * with his own "hidden" wording, as on /yellow-jacket-removal.
+ * A ground nest takes the visible-nest price (owner, Dec 28 2026, 7:52 PM: "Ground nests are just all 175.").
  * Search phrases (Keyword Planner, Ontario, Dec 2026): ground wasps 480, ground wasp nest 320,
  * ground hornets 170, underground wasp nest 110.
  * Sources for the facts are listed in the project doc chats/gnw-blog-17-log-a-wasp-post-3.md.
  */
 const VISIBLE = priceOf("visible-nest");
-const HIDDEN = priceOf("hidden-nest");
 const POST_1 = "/blog/how-to-get-rid-of-a-wasp-nest";
 const POST_2 = "/blog/wasp-nest-in-wall-or-soffit";
 const YELLOW_JACKETS = "/yellow-jacket-removal";
@@ -27,6 +25,7 @@ export const WASPS_IN_THE_GROUND: BlogPost = {
   metaDescription:
     "Ground wasps coming out of a hole in the lawn in Toronto or the GTA? How to tell a ground wasp nest from harmless digger wasps, what to do today and what to avoid.",
   datePublished: "2026-12-27",
+  dateModified: "2026-12-28",
   summary:
     "Wasps pouring out of a hole in the lawn means the nest is underground. How to tell it from harmless digger wasps, what to do today, and why the lawnmower is the real risk.",
 
@@ -90,7 +89,7 @@ export const WASPS_IN_THE_GROUND: BlogPost = {
       blocks: [
         "We treat a ground nest through its entrance, so the product goes where the colony is. A small amount goes directly into the hole. Nothing is sprayed across your lawn or garden.",
         homepageFaq("How quickly will the wasps be gone?").a,
-        `A visible nest is $${VISIBLE} and a hidden nest is $${HIDDEN}, ${PLUS_HST}. ${NEST_TYPE_EXPLANATION.hidden} We confirm your total price on the phone before starting work.`,
+        `A nest in the ground is $${VISIBLE} ${PLUS_HST}. We confirm your total price on the phone before starting work.`,
         { guarantee: true },
         { link: { lead: "See common jobs added up on our", text: "wasp nest removal cost page", href: COST_PAGE.href } },
         `Call ${PHONE_TOLLFREE.display} and tell us where the hole is and how close it is to a door, a path or a play area.`,
