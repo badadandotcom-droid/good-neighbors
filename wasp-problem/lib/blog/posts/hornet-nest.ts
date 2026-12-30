@@ -33,6 +33,7 @@ export const HORNET_NEST: BlogPost = {
   metaDescription:
     "Found a hornet nest in a tree, hedge or under the eaves in Toronto or the GTA? How to tell a bald-faced hornet nest, when to leave it and how to get rid of it.",
   datePublished: "2026-12-28",
+  dateModified: "2026-12-30",
   summary:
     "A grey paper ball in a tree, a hedge or under the eaves is a hornet nest. How to tell what built it, when it can stay, what never to do and how it is removed.",
 
@@ -121,6 +122,7 @@ export const HORNET_NEST: BlogPost = {
         homepageFaq("Do you take the nest away?").a,
         homepageFaq("How quickly will the wasps be gone?").a,
         "Bald-faced hornets are stubborn, more than most wasps. The ones that were out flying when the nest was treated keep coming back to the spot and trying again.",
+        "Sometimes they rebuild in the same spot. If that happens within 90 days, it is covered by our guarantee: we come back and deal with it at no additional charge.",
         stillSeeingActivity(),
         `Hornets are priced the same as wasps. A visible nest is $${VISIBLE} ${PLUS_HST}. ${NEST_TYPE_EXPLANATION.visible} When the nest is 10 to 25 ft up, the ladder fee of $${LADDER} ${PLUS_HST} is added. Over 25 ft is quoted separately. We confirm your total price on the phone before starting work.`,
         { guarantee: true },
