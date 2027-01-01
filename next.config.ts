@@ -26,6 +26,14 @@ const nextConfig: NextConfig = {
         destination: "/wildlife/something-in-the-attic",
         statusCode: 302,
       },
+      {
+        // The December special page ($999 + HST, Dec 1 to Dec 31 2026) is down
+        // (owner's yes Nov 30 2026; taken down Jan 1 2027, 12:05 AM, by the
+        // scheduled task in GNW Website 42). Temporary (302), like November.
+        source: "/december-special",
+        destination: "/wildlife/something-in-the-attic",
+        statusCode: 302,
+      },
     ];
   },
 };
